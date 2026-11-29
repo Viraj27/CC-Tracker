@@ -12,6 +12,30 @@
     "issuer": null
   },
   {
+    "id": "doc-2026-11-28-samsung-wallet-installments",
+    "kind": "shopping",
+    "title": "Samsung Wallet: up to $150 back when paying by installments",
+    "url": "https://www.doctorofcredit.com/ymmv-samsung-wallet-get-up-to-300-back-when-you-use-installment-payments/",
+    "source": "doctorofcredit",
+    "published": "2026-11-28",
+    "added": "2026-11-29",
+    "expires": null,
+    "card_id": null,
+    "issuer": null
+  },
+  {
+    "id": "doc-2026-11-28-target-giftcards-10-off",
+    "kind": "shopping",
+    "title": "Target gift cards: 10% off, up to $50, on Dec 5-6",
+    "url": "https://www.doctorofcredit.com/target-10-off-target-giftcards-12-5-12-6-up-to-50-off/",
+    "source": "doctorofcredit",
+    "published": "2026-11-28",
+    "added": "2026-11-29",
+    "expires": "2026-12-06",
+    "card_id": null,
+    "issuer": null
+  },
+  {
     "id": "doc-2026-11-27-amazon-bf-giftcard-sale",
     "kind": "shopping",
     "title": "Amazon Black Friday gift card sale: $100 Lowe's for $85 and more",
@@ -432,18 +456,6 @@
     "issuer": "citi"
   },
   {
-    "id": "doc-2026-11-23-shoprite-gift-card-20-off",
-    "kind": "shopping",
-    "title": "ShopRite: $20 off next shop when buying $100 in gift cards, Nov 22-28",
-    "url": "https://www.doctorofcredit.com/shoprite-purchase-100-in-gift-cards-save-15-on-your-next-shop-2/",
-    "source": "doctorofcredit",
-    "published": "2026-11-23",
-    "added": "2026-11-23",
-    "expires": "2026-11-28",
-    "card_id": null,
-    "issuer": null
-  },
-  {
     "id": "doc-2026-11-23-skyla-cu-visa-250",
     "kind": "card_offer",
     "title": "Skyla Credit Union Visa Signature: $250 bonus and 4% cash back, Nov 22-Dec 5",
@@ -488,18 +500,6 @@
     "published": "2026-11-22",
     "added": "2026-11-23",
     "expires": null,
-    "card_id": null,
-    "issuer": null
-  },
-  {
-    "id": "doc-2026-11-22-office-depot-mc-gift-card-15-off",
-    "kind": "shopping",
-    "title": "Office Depot/OfficeMax: $15 off $300 Mastercard gift cards, Nov 22-28",
-    "url": "https://www.doctorofcredit.com/office-depot-max-stores-buy-300-in-mastercard-giftcards-get-15-instant-discount-2-13-2-19/",
-    "source": "doctorofcredit",
-    "published": "2026-11-22",
-    "added": "2026-11-23",
-    "expires": "2026-11-28",
     "card_id": null,
     "issuer": null
   },
@@ -884,18 +884,6 @@
     "published": "2026-11-18",
     "added": "2026-11-19",
     "expires": null,
-    "card_id": null,
-    "issuer": null
-  },
-  {
-    "id": "doc-2026-11-18-target-apple-giftcard-bonus",
-    "kind": "shopping",
-    "title": "Target.com: $15 Target gift card with $100 Apple gift card, 11/22-11/28",
-    "url": "https://www.doctorofcredit.com/target-com-buy-100-apple-giftcard-get-15-target-giftcard-bonus-11-22-11-28/",
-    "source": "doctorofcredit",
-    "published": "2026-11-18",
-    "added": "2026-11-19",
-    "expires": "2026-11-28",
     "card_id": null,
     "issuer": null
   },

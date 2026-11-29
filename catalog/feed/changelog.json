@@ -185,5 +185,49 @@
     "effective": null,
     "source_url": "https://creditcards.chase.com/business-credit-cards/world-of-hyatt/hyatt-business-card",
     "confirmed_by": "official_page"
+  },
+  {
+    "date": "2026-11-29",
+    "card_id": "citi-aadvantage-executive",
+    "path": "public_offer.bonus",
+    "label": "Welcome bonus",
+    "from": 100000,
+    "to": 80000,
+    "effective": null,
+    "source_url": "https://creditcards.aa.com/citi-executive-card-american-airlines-direct/",
+    "confirmed_by": "official_page"
+  },
+  {
+    "date": "2026-11-29",
+    "card_id": "citi-aadvantage-globe",
+    "path": "public_offer.bonus",
+    "label": "Welcome bonus",
+    "from": 90000,
+    "to": 60000,
+    "effective": null,
+    "source_url": "https://creditcards.aa.com/credit-cards/citi-globe-card-american-airlines-direct/",
+    "confirmed_by": "official_page"
+  },
+  {
+    "date": "2026-11-29",
+    "card_id": "citi-aadvantage-platinum-select",
+    "path": "public_offer.bonus",
+    "label": "Welcome bonus",
+    "from": 80000,
+    "to": 50000,
+    "effective": null,
+    "source_url": "https://creditcards.aa.com/credit-cards/citi-platinum-card-american-airlines-direct/",
+    "confirmed_by": "official_page"
+  },
+  {
+    "date": "2026-11-29",
+    "card_id": "us-bank-altitude-connect",
+    "path": "public_offer.bonus",
+    "label": "Welcome bonus",
+    "from": 30000,
+    "to": 20000,
+    "effective": null,
+    "source_url": "https://www.usbank.com/credit-cards/altitude-connect-visa-signature-credit-card.html",
+    "confirmed_by": "official_page"
   }
 ]
