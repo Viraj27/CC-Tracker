@@ -1,5 +1,77 @@
 [
   {
+    "id": "doc-2026-11-30-bjs-doordash-giftcard",
+    "kind": "shopping",
+    "title": "BJ's Wholesale: $100 DoorDash gift card for $79.99 (limit 3)",
+    "url": "https://www.doctorofcredit.com/bjs-wholesale-100-doordash-p-giftcard-for-79-99-limit-3/",
+    "source": "doctorofcredit",
+    "published": "2026-11-30",
+    "added": "2026-12-01",
+    "expires": null,
+    "card_id": null,
+    "issuer": null
+  },
+  {
+    "id": "doc-2026-11-30-breeze-cyber50",
+    "kind": "shopping",
+    "title": "Breeze Airways: 50% off base fare with a Cyber Monday code",
+    "url": "https://www.doctorofcredit.com/breeze-airways-50-off-base-price-with-promo-code-cyber50/",
+    "source": "doctorofcredit",
+    "published": "2026-11-30",
+    "added": "2026-12-01",
+    "expires": null,
+    "card_id": null,
+    "issuer": null
+  },
+  {
+    "id": "doc-2026-11-30-capone-discover-giftcard-redemptions",
+    "kind": "shopping",
+    "title": "Capital One & Discover: discounted gift card redemptions",
+    "url": "https://www.doctorofcredit.com/capital-one-discover-discount-on-select-gift-card-redemptions-apple-doordash-more/",
+    "source": "doctorofcredit",
+    "published": "2026-11-30",
+    "added": "2026-12-01",
+    "expires": null,
+    "card_id": null,
+    "issuer": null
+  },
+  {
+    "id": "doc-2026-11-30-capone-shopping-squarespace",
+    "kind": "shopping",
+    "title": "Capital One Shopping: bonus with Squarespace signup (free with Amex Business Gold)",
+    "url": "https://www.doctorofcredit.com/ymmv-capital-one-shopping-get-300-with-squarespace-signup-free-with-amex-business-gold/",
+    "source": "doctorofcredit",
+    "published": "2026-11-30",
+    "added": "2026-12-01",
+    "expires": null,
+    "card_id": null,
+    "issuer": null
+  },
+  {
+    "id": "doc-2026-11-30-citi-ty-giftcards-10-off",
+    "kind": "shopping",
+    "title": "Citi ThankYou: 10% off select gift card redemptions",
+    "url": "https://www.doctorofcredit.com/citi-thankyou-points-10-off-select-giftcards-one4all-doordash-inkind-more/",
+    "source": "doctorofcredit",
+    "published": "2026-11-30",
+    "added": "2026-12-01",
+    "expires": null,
+    "card_id": null,
+    "issuer": null
+  },
+  {
+    "id": "doc-2026-11-30-topcashback-quickbooks",
+    "kind": "shopping",
+    "title": "TopCashback: $60+ moneymaker with a QuickBooks subscription",
+    "url": "https://www.doctorofcredit.com/topcashback-60-moneymaker-with-quickbooks-subscription/",
+    "source": "doctorofcredit",
+    "published": "2026-11-30",
+    "added": "2026-12-01",
+    "expires": null,
+    "card_id": null,
+    "issuer": null
+  },
+  {
     "id": "doc-2026-11-28-amexgiftcard-no-fees",
     "kind": "shopping",
     "title": "AmExGiftCard.com: purchase fees waived on Vanilla eGift cards with a promo code",
@@ -404,18 +476,6 @@
     "published": "2026-11-23",
     "added": "2026-11-24",
     "expires": null,
-    "card_id": null,
-    "issuer": null
-  },
-  {
-    "id": "doc-2026-11-23-dunkin-free-coffee-1130",
-    "kind": "shopping",
-    "title": "Dunkin: free hot or iced coffee on Nov 30",
-    "url": "https://www.doctorofcredit.com/dunkin-donuts-free-hot-or-iced-coffee-on-11-30/",
-    "source": "doctorofcredit",
-    "published": "2026-11-23",
-    "added": "2026-11-24",
-    "expires": "2026-11-30",
     "card_id": null,
     "issuer": null
   },
@@ -1042,18 +1102,6 @@
     "expires": null,
     "card_id": null,
     "issuer": "chase"
-  },
-  {
-    "id": "doc-2026-11-16-chipotle-giftcard",
-    "kind": "shopping",
-    "title": "Chipotle: $50 gift card gets $10 promo code, Nov 27-30",
-    "url": "https://www.doctorofcredit.com/chipotle-purchase-50-giftcard-get-10-promotional-code-11-27-11-30/",
-    "source": "doctorofcredit",
-    "published": "2026-11-16",
-    "added": "2026-11-17",
-    "expires": "2026-11-30",
-    "card_id": null,
-    "issuer": null
   },
   {
     "id": "doc-2026-11-16-costco-50-off-500",
