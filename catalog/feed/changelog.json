@@ -229,5 +229,16 @@
     "effective": null,
     "source_url": "https://www.usbank.com/credit-cards/altitude-connect-visa-signature-credit-card.html",
     "confirmed_by": "official_page"
+  },
+  {
+    "date": "2026-12-01",
+    "card_id": "amex-hilton-honors-surpass",
+    "path": "annual_fee.first_year_waived",
+    "label": "First-year annual fee waived",
+    "from": "No",
+    "to": "Yes ($0 first year, then $150)",
+    "effective": null,
+    "source_url": "https://www.americanexpress.com/us/credit-cards/card/hilton-honors-surpass/",
+    "confirmed_by": "official_page"
   }
 ]
