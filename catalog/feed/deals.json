@@ -1,5 +1,113 @@
 [
   {
+    "id": "doc-2026-12-02-amazon-health-beauty-10-back",
+    "kind": "shopping",
+    "title": "Amazon: $10 back when spending $20 on health and beauty items",
+    "url": "https://www.doctorofcredit.com/amazon-get-10-back-when-spending-20-on-health-beauty-items-tylenol-hand-cream-listerine-band-aid-more/",
+    "source": "doctorofcredit",
+    "published": "2026-12-02",
+    "added": "2026-12-03",
+    "expires": null,
+    "card_id": null,
+    "issuer": null
+  },
+  {
+    "id": "doc-2026-12-02-amex-offers-exxon",
+    "kind": "card_linked",
+    "title": "Amex Offers (targeted): 10% back at ExxonMobil, up to $10, valid 12/2-12/31",
+    "url": "https://www.doctorofcredit.com/targeted-amex-offers-save-10-on-exxonmobil-up-to-10-back-valid-12-2-12-31/",
+    "source": "doctorofcredit",
+    "published": "2026-12-02",
+    "added": "2026-12-03",
+    "expires": "2026-12-31",
+    "card_id": null,
+    "issuer": "amex"
+  },
+  {
+    "id": "doc-2026-12-02-amex-offers-marriott",
+    "kind": "card_linked",
+    "title": "Amex Offers (targeted): Marriott, spend $450 and get $200 back",
+    "url": "https://www.doctorofcredit.com/amex-offers-marriott-spend-300-450-get-150-200-back/",
+    "source": "doctorofcredit",
+    "published": "2026-12-02",
+    "added": "2026-12-03",
+    "expires": null,
+    "card_id": null,
+    "issuer": null
+  },
+  {
+    "id": "doc-2026-12-02-citi-aadvantage-platinum-select-80k",
+    "kind": "card_offer",
+    "title": "Citi AAdvantage Platinum Select: post updated, 80,000 miles with $2,000 spend",
+    "url": "https://www.doctorofcredit.com/citi-aadvantage-platinum-select-world-elite-mastercard-80000-miles/",
+    "source": "doctorofcredit",
+    "published": "2026-12-02",
+    "added": "2026-12-03",
+    "expires": null,
+    "card_id": "citi-aadvantage-platinum-select",
+    "issuer": "citi"
+  },
+  {
+    "id": "doc-2026-12-02-citi-offers-home-depot",
+    "kind": "card_linked",
+    "title": "Citi Offers: $5 off $50 at Home Depot, three times",
+    "url": "https://www.doctorofcredit.com/citi-offers-15-off-home-depot-up-to-30-back/",
+    "source": "doctorofcredit",
+    "published": "2026-12-02",
+    "added": "2026-12-03",
+    "expires": null,
+    "card_id": null,
+    "issuer": "citi"
+  },
+  {
+    "id": "doc-2026-12-02-cvs-offers-multi",
+    "kind": "card_linked",
+    "title": "Amex, Chase, Wells Fargo and U.S. Bank Offers: 10-15% back at CVS",
+    "url": "https://www.doctorofcredit.com/amex-offers-get-10-off-cvs-max-10-back/",
+    "source": "doctorofcredit",
+    "published": "2026-12-02",
+    "added": "2026-12-03",
+    "expires": null,
+    "card_id": null,
+    "issuer": null
+  },
+  {
+    "id": "doc-2026-12-02-topcashback-quickbooks",
+    "kind": "shopping",
+    "title": "TopCashback: about $60 net gain from a QuickBooks subscription",
+    "url": "https://www.doctorofcredit.com/topcashback-60-moneymaker-with-quickbooks-subscription/",
+    "source": "doctorofcredit",
+    "published": "2026-12-02",
+    "added": "2026-12-03",
+    "expires": null,
+    "card_id": null,
+    "issuer": null
+  },
+  {
+    "id": "doc-2026-12-02-wells-fargo-offers-home-depot",
+    "kind": "card_linked",
+    "title": "Wells Fargo Offers: 10% back at Home Depot, up to $11",
+    "url": "https://www.doctorofcredit.com/amex-wells-usbank-offers-get-10-back-on-home-depot-up-to-25-back/",
+    "source": "doctorofcredit",
+    "published": "2026-12-02",
+    "added": "2026-12-03",
+    "expires": null,
+    "card_id": null,
+    "issuer": null
+  },
+  {
+    "id": "doc-2026-12-02-youtube-memberships-offers",
+    "kind": "card_linked",
+    "title": "Chase/BofA Offers: 100% back on YouTube channel memberships, up to $6",
+    "url": "https://www.doctorofcredit.com/chase-offers-bofa-100-back-on-youtube-channel-memberships-up-to-6/",
+    "source": "doctorofcredit",
+    "published": "2026-12-02",
+    "added": "2026-12-03",
+    "expires": null,
+    "card_id": null,
+    "issuer": null
+  },
+  {
     "id": "doc-2026-11-28-amexgiftcard-no-fees",
     "kind": "shopping",
     "title": "AmExGiftCard.com: purchase fees waived on Vanilla eGift cards with a promo code",
@@ -404,18 +512,6 @@
     "published": "2026-11-23",
     "added": "2026-11-24",
     "expires": null,
-    "card_id": null,
-    "issuer": null
-  },
-  {
-    "id": "doc-2026-11-23-dunkin-free-coffee-1130",
-    "kind": "shopping",
-    "title": "Dunkin: free hot or iced coffee on Nov 30",
-    "url": "https://www.doctorofcredit.com/dunkin-donuts-free-hot-or-iced-coffee-on-11-30/",
-    "source": "doctorofcredit",
-    "published": "2026-11-23",
-    "added": "2026-11-24",
-    "expires": "2026-11-30",
     "card_id": null,
     "issuer": null
   },
@@ -1042,18 +1138,6 @@
     "expires": null,
     "card_id": null,
     "issuer": "chase"
-  },
-  {
-    "id": "doc-2026-11-16-chipotle-giftcard",
-    "kind": "shopping",
-    "title": "Chipotle: $50 gift card gets $10 promo code, Nov 27-30",
-    "url": "https://www.doctorofcredit.com/chipotle-purchase-50-giftcard-get-10-promotional-code-11-27-11-30/",
-    "source": "doctorofcredit",
-    "published": "2026-11-16",
-    "added": "2026-11-17",
-    "expires": "2026-11-30",
-    "card_id": null,
-    "issuer": null
   },
   {
     "id": "doc-2026-11-16-costco-50-off-500",
