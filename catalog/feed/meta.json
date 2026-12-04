@@ -1,1 +1,1 @@
-{"ran_at": "2026-12-03T11:03:52Z", "items_seen": 15, "status": "ok", "confirmations": {"attempted": 10, "failed": 8}}
+{ "ran_at": "2026-12-04T11:04:58Z", "items_seen": 12, "status": "failed", "reason": "issuer pages unreachable from this environment", "confirmations": { "attempted": 10, "failed": 10 } }
