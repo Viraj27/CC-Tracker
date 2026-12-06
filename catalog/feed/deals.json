@@ -1,5 +1,113 @@
 [
   {
+    "id": "doc-2026-12-04-airpods-5-99",
+    "kind": "shopping",
+    "title": "Amazon and Best Buy: Apple AirPods 5 at $99",
+    "url": "https://www.doctorofcredit.com/amazon-best-buy-apple-airpods-5-for-99-lowest-ever/",
+    "source": "doctorofcredit",
+    "published": "2026-12-04",
+    "added": "2026-12-06",
+    "expires": null,
+    "card_id": null,
+    "issuer": null
+  },
+  {
+    "id": "doc-2026-12-04-amex-offers-chewy",
+    "kind": "card_linked",
+    "title": "Amex Offers (targeted): Chewy, spend $75 and get $15 back",
+    "url": "https://www.doctorofcredit.com/targeted-amex-offer-chewy-com-spend-75-receive-25-statement-credit-2/",
+    "source": "doctorofcredit",
+    "published": "2026-12-04",
+    "added": "2026-12-06",
+    "expires": null,
+    "card_id": null,
+    "issuer": "amex"
+  },
+  {
+    "id": "doc-2026-12-04-chase-boa-offers-chewy",
+    "kind": "card_linked",
+    "title": "Chase and Bank of America offers: Chewy, $10 back on $50+",
+    "url": "https://www.doctorofcredit.com/bank-amerideals-chase-offers-chewy-15-off-49/",
+    "source": "doctorofcredit",
+    "published": "2026-12-04",
+    "added": "2026-12-06",
+    "expires": null,
+    "card_id": null,
+    "issuer": null
+  },
+  {
+    "id": "doc-2026-12-04-chase-offers-metro-tmobile",
+    "kind": "card_linked",
+    "title": "Chase Offers (targeted): Metro by T-Mobile, 25% back up to $50",
+    "url": "https://www.doctorofcredit.com/targeted-chase-offers-metro-by-t-mobile-get-15-back-up-to-50/",
+    "source": "doctorofcredit",
+    "published": "2026-12-04",
+    "added": "2026-12-06",
+    "expires": null,
+    "card_id": null,
+    "issuer": "chase"
+  },
+  {
+    "id": "doc-2026-12-04-citi-offers-uber",
+    "kind": "card_linked",
+    "title": "Citi Offers: $10 off Uber and Uber Eats",
+    "url": "https://www.doctorofcredit.com/citi-offers-uber-ubereats-deals/",
+    "source": "doctorofcredit",
+    "published": "2026-12-04",
+    "added": "2026-12-06",
+    "expires": null,
+    "card_id": null,
+    "issuer": "citi"
+  },
+  {
+    "id": "doc-2026-12-03-amex-chase-offers-turo",
+    "kind": "card_linked",
+    "title": "Amex and Chase offers: Turo, spend $150 and get $30 back",
+    "url": "https://www.doctorofcredit.com/targeted-amex-offer-turo-spend-150-receive-30-statement-credit/",
+    "source": "doctorofcredit",
+    "published": "2026-12-03",
+    "added": "2026-12-06",
+    "expires": null,
+    "card_id": null,
+    "issuer": "amex"
+  },
+  {
+    "id": "doc-2026-12-03-chase-amazon-visa-ai-tools",
+    "kind": "card_offer",
+    "title": "Chase Amazon Visa (targeted): spend $30 on AI tools, get $10 back",
+    "url": "https://www.doctorofcredit.com/targeted-chase-amazon-visa-spend-30-on-select-ai-tools-get-10-back-chatgpt-claude-perplexity-more/",
+    "source": "doctorofcredit",
+    "published": "2026-12-03",
+    "added": "2026-12-06",
+    "expires": null,
+    "card_id": null,
+    "issuer": "chase"
+  },
+  {
+    "id": "doc-2026-12-03-doordash-dashpass-trivia",
+    "kind": "shopping",
+    "title": "DoorDash DashPass trivia: $5 off $12 (may vary)",
+    "url": "https://www.doctorofcredit.com/ymmv-doordash-dashpass-trivia-10-off-12-when-answering-5-questions-correctly/",
+    "source": "doctorofcredit",
+    "published": "2026-12-03",
+    "added": "2026-12-06",
+    "expires": null,
+    "card_id": null,
+    "issuer": null
+  },
+  {
+    "id": "doc-2026-12-03-southwest-portal-2000",
+    "kind": "shopping",
+    "title": "Southwest shopping portal: spend $200, earn 2,000 points (11/30-12/6)",
+    "url": "https://www.doctorofcredit.com/southwest-shopping-portal-spend-200-earn-2000-points-11-30-12-6/",
+    "source": "doctorofcredit",
+    "published": "2026-12-03",
+    "added": "2026-12-06",
+    "expires": "2026-12-06",
+    "card_id": null,
+    "issuer": null
+  },
+  {
     "id": "doc-2026-12-02-amazon-health-beauty-10-back",
     "kind": "shopping",
     "title": "Amazon: $10 back when spending $20 on health and beauty items",
@@ -550,18 +658,6 @@
     "expires": null,
     "card_id": null,
     "issuer": "citi"
-  },
-  {
-    "id": "doc-2026-11-23-skyla-cu-visa-250",
-    "kind": "card_offer",
-    "title": "Skyla Credit Union Visa Signature: $250 bonus and 4% cash back, Nov 22-Dec 5",
-    "url": "https://www.doctorofcredit.com/nationwide-skyla-credit-union-visa-signature-250-bonus-4-cashback-on-all-purchases-11-22-12-5/",
-    "source": "doctorofcredit",
-    "published": "2026-11-23",
-    "added": "2026-11-24",
-    "expires": "2026-12-05",
-    "card_id": null,
-    "issuer": null
   },
   {
     "id": "doc-2026-11-22-amazon-music-3-months-free",
