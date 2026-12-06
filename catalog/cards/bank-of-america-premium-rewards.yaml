@@ -16,7 +16,8 @@ annual_fee:
   first_year_waived: false
   source_url: https://www.bankofamerica.com/credit-cards/products/premium-rewards-credit-card/
   last_verified: 2026-11-14
-  verified: true
+  verified: false
+  note: "Not confirmed on 2026-12-06: the product page loads but its fee is not in the page text a plain request or headless browser can read."
 public_offer:
   bonus: 60000
   unit: points
