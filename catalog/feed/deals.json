@@ -1,5 +1,65 @@
 [
   {
+    "id": "doc-2026-12-07-7eleven-gas-discount",
+    "kind": "shopping",
+    "title": "7-Eleven/Speedway: $0.50 off per gallon on the 7th and 11th each month",
+    "url": "https://www.doctorofcredit.com/7-eleven-0-5-off-per-gallon-on-7th-11th-each-month-through-7-11-26/",
+    "source": "doctorofcredit",
+    "published": "2026-12-07",
+    "added": "2026-12-07",
+    "expires": "2026-12-11",
+    "card_id": null,
+    "issuer": null
+  },
+  {
+    "id": "doc-2026-12-07-walgreens-5-free-prints",
+    "kind": "shopping",
+    "title": "Walgreens: 5 free 4x6 prints with a promo code",
+    "url": "https://www.doctorofcredit.com/walgreens-20-free-4x6-prints-with-promo-code-flash20-10-14-12pm-2pm-central-only/",
+    "source": "doctorofcredit",
+    "published": "2026-12-07",
+    "added": "2026-12-07",
+    "expires": null,
+    "card_id": null,
+    "issuer": null
+  },
+  {
+    "id": "doc-2026-12-06-amazon-airpods-lowest",
+    "kind": "shopping",
+    "title": "Amazon: lowest-ever prices on AirPods 5 and AirPods Pro 3",
+    "url": "https://www.doctorofcredit.com/amazon-lowest-ever-prices-on-apple-airpods-5-89-airpods-pro-3-149/",
+    "source": "doctorofcredit",
+    "published": "2026-12-06",
+    "added": "2026-12-07",
+    "expires": null,
+    "card_id": null,
+    "issuer": null
+  },
+  {
+    "id": "doc-2026-12-06-dollar-general-giftcards-15",
+    "kind": "shopping",
+    "title": "Dollar General: 15% off select gift cards",
+    "url": "https://www.doctorofcredit.com/12-11-dollar-general-15-off-giftcards-for-starbucks-mcdonalds-ulta-more/",
+    "source": "doctorofcredit",
+    "published": "2026-12-06",
+    "added": "2026-12-07",
+    "expires": "2026-12-11",
+    "card_id": null,
+    "issuer": null
+  },
+  {
+    "id": "doc-2026-12-06-panera-bonus-card",
+    "kind": "shopping",
+    "title": "Panera: $10 bonus card per $50 in gift cards",
+    "url": "https://www.doctorofcredit.com/panera-bread-get-10-bonus-card-for-every-50-in-giftcards-purchased-11-9-12-31/",
+    "source": "doctorofcredit",
+    "published": "2026-12-06",
+    "added": "2026-12-07",
+    "expires": "2026-12-31",
+    "card_id": null,
+    "issuer": null
+  },
+  {
     "id": "doc-2026-12-02-amazon-health-beauty-10-back",
     "kind": "shopping",
     "title": "Amazon: $10 back when spending $20 on health and beauty items",
@@ -128,18 +188,6 @@
     "published": "2026-11-28",
     "added": "2026-11-29",
     "expires": null,
-    "card_id": null,
-    "issuer": null
-  },
-  {
-    "id": "doc-2026-11-28-target-giftcards-10-off",
-    "kind": "shopping",
-    "title": "Target gift cards: 10% off, up to $50, on Dec 5-6",
-    "url": "https://www.doctorofcredit.com/target-10-off-target-giftcards-12-5-12-6-up-to-50-off/",
-    "source": "doctorofcredit",
-    "published": "2026-11-28",
-    "added": "2026-11-29",
-    "expires": "2026-12-06",
     "card_id": null,
     "issuer": null
   },
@@ -528,18 +576,6 @@
     "issuer": null
   },
   {
-    "id": "doc-2026-11-23-paypal-rewards-pay-in-4",
-    "kind": "shopping",
-    "title": "Targeted PayPal Rewards: 25% back on Pay-in-4 purchases, up to $25, Nov 23-Dec 6",
-    "url": "https://www.doctorofcredit.com/targeted-paypal-rewards-get-25-back-on-purchases-with-pay-in-4-up-to-25-back-11-23-12-6/",
-    "source": "doctorofcredit",
-    "published": "2026-11-23",
-    "added": "2026-11-24",
-    "expires": "2026-12-06",
-    "card_id": null,
-    "issuer": null
-  },
-  {
     "id": "doc-2026-11-23-rakuten-citi-cards",
     "kind": "shopping",
     "title": "Rakuten adds more Citi cards to its portal, up to $175",
@@ -552,18 +588,6 @@
     "issuer": "citi"
   },
   {
-    "id": "doc-2026-11-23-skyla-cu-visa-250",
-    "kind": "card_offer",
-    "title": "Skyla Credit Union Visa Signature: $250 bonus and 4% cash back, Nov 22-Dec 5",
-    "url": "https://www.doctorofcredit.com/nationwide-skyla-credit-union-visa-signature-250-bonus-4-cashback-on-all-purchases-11-22-12-5/",
-    "source": "doctorofcredit",
-    "published": "2026-11-23",
-    "added": "2026-11-24",
-    "expires": "2026-12-05",
-    "card_id": null,
-    "issuer": null
-  },
-  {
     "id": "doc-2026-11-22-amazon-music-3-months-free",
     "kind": "shopping",
     "title": "Amazon Music Unlimited: free 3-month trial",
@@ -572,18 +596,6 @@
     "published": "2026-11-22",
     "added": "2026-11-23",
     "expires": null,
-    "card_id": null,
-    "issuer": null
-  },
-  {
-    "id": "doc-2026-11-22-family-dollar-15-off",
-    "kind": "shopping",
-    "title": "Family Dollar: 15% off almost everything on Dec 5-6",
-    "url": "https://www.doctorofcredit.com/family-dollar-15-off-almost-everything-on-december-5-6/",
-    "source": "doctorofcredit",
-    "published": "2026-11-22",
-    "added": "2026-11-23",
-    "expires": "2026-12-06",
     "card_id": null,
     "issuer": null
   },
