@@ -229,5 +229,16 @@
     "effective": null,
     "source_url": "https://www.usbank.com/credit-cards/altitude-connect-visa-signature-credit-card.html",
     "confirmed_by": "official_page"
+  },
+  {
+    "date": "2026-12-09",
+    "card_id": "wells-fargo-active-cash",
+    "path": "public_offer.bonus",
+    "label": "Welcome bonus",
+    "from": 200,
+    "to": 100,
+    "effective": null,
+    "source_url": "https://creditcards.wellsfargo.com/active-cash-credit-card/",
+    "confirmed_by": "official_page"
   }
 ]
