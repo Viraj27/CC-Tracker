@@ -1,5 +1,41 @@
 [
   {
+    "id": "doc-2026-12-10-last-bottle-wine-referral",
+    "kind": "shopping",
+    "title": "Last Bottle Wines: free wine via referral, 12/10-12/11",
+    "url": "https://www.doctorofcredit.com/free-wine-from-last-bottle-wines-via-referral-12-10-12-11/",
+    "source": "doctorofcredit",
+    "published": "2026-12-10",
+    "added": "2026-12-10",
+    "expires": null,
+    "card_id": null,
+    "issuer": null
+  },
+  {
+    "id": "doc-2026-12-10-robinhood-card-details",
+    "kind": "card_offer",
+    "title": "Robinhood credit card: 3x on all purchases, no wait list",
+    "url": "https://www.doctorofcredit.com/robinhood-credit-card-full-details-3x-on-all-purchases-no-cap/",
+    "source": "doctorofcredit",
+    "published": "2026-12-10",
+    "added": "2026-12-10",
+    "expires": null,
+    "card_id": null,
+    "issuer": null
+  },
+  {
+    "id": "doc-2026-12-09-7eleven-gold-pass",
+    "kind": "shopping",
+    "title": "7-Eleven Gold Pass from $35.50 a year ($47.50 for everyone)",
+    "url": "https://www.doctorofcredit.com/7-eleven-gold-pass-as-low-as-35-50-per-year-students-teachers-first-responders-military-veterans-47-50-for-everybody-else/",
+    "source": "doctorofcredit",
+    "published": "2026-12-09",
+    "added": "2026-12-10",
+    "expires": null,
+    "card_id": null,
+    "issuer": null
+  },
+  {
     "id": "doc-2026-12-09-amazon-send-driver-5",
     "kind": "shopping",
     "title": "Amazon: send your delivery driver $5 for free (second round)",
@@ -10,6 +46,66 @@
     "expires": null,
     "card_id": null,
     "issuer": null
+  },
+  {
+    "id": "doc-2026-12-09-amex-offer-lowes-20",
+    "kind": "card_linked",
+    "title": "Amex Offer: spend $100 at Lowe's, get $20 back",
+    "url": "https://www.doctorofcredit.com/amex-offers-lowes-spend-100-get-20-statement-credit/",
+    "source": "doctorofcredit",
+    "published": "2026-12-09",
+    "added": "2026-12-10",
+    "expires": null,
+    "card_id": null,
+    "issuer": "amex"
+  },
+  {
+    "id": "doc-2026-12-09-figfcu-business-visa-1000",
+    "kind": "card_offer",
+    "title": "FIGFCU Business Visa: $1,000 signup bonus",
+    "url": "https://www.doctorofcredit.com/farmers-insurance-federal-credit-union-figfcu-business-visa-card-1000-signup-bonus/",
+    "source": "doctorofcredit",
+    "published": "2026-12-09",
+    "added": "2026-12-10",
+    "expires": null,
+    "card_id": null,
+    "issuer": null
+  },
+  {
+    "id": "doc-2026-12-09-google-fi-75-off",
+    "kind": "shopping",
+    "title": "Google Fi: 75% off for 12 months, ends 12/14",
+    "url": "https://www.doctorofcredit.com/google-fi-75-off-for-12-months/",
+    "source": "doctorofcredit",
+    "published": "2026-12-09",
+    "added": "2026-12-10",
+    "expires": "2026-12-14",
+    "card_id": null,
+    "issuer": null
+  },
+  {
+    "id": "doc-2026-12-09-walmart-10-off-35",
+    "kind": "shopping",
+    "title": "Walmart: $10 off $35+ with a promo code on next 3 orders",
+    "url": "https://www.doctorofcredit.com/walmart-10-off-35-with-promo-code-fast30-next-3-delivery-pickup-orders/",
+    "source": "doctorofcredit",
+    "published": "2026-12-09",
+    "added": "2026-12-10",
+    "expires": null,
+    "card_id": null,
+    "issuer": null
+  },
+  {
+    "id": "doc-2026-12-09-wells-fargo-premier-autograph",
+    "kind": "card_offer",
+    "title": "Wells Fargo Premier Autograph (private bank version): 100k bonus reported",
+    "url": "https://www.doctorofcredit.com/wells-fargo-autograph-journey-card-premier-private-bank-versions-100k-bonus-additional-benefits/",
+    "source": "doctorofcredit",
+    "published": "2026-12-09",
+    "added": "2026-12-10",
+    "expires": null,
+    "card_id": null,
+    "issuer": "wells_fargo"
   },
   {
     "id": "doc-2026-12-08-airline-portals-bonus-miles",
