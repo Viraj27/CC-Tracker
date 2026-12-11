@@ -18,7 +18,7 @@ annual_fee:
   last_verified: 2026-06-08
   verified: false
   source_type: community
-  note: "Not confirmed on 2026-11-14: Citi's product page shows no fee without signing in, and the card is not on Citi's all-cards list. Amount is from credit-card-bonuses-api 2026-06-08."
+  note: "Not confirmed on 2026-12-11: Citi's product page states no fee and says the card has been closed to new applications since 2026-05-28. Amount is from credit-card-bonuses-api 2026-06-08."
 public_offer:
   bonus: 200
   unit: usd
