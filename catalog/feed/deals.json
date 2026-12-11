@@ -1,5 +1,77 @@
 [
   {
+    "id": "doc-2026-12-11-burger-king-snoopy-beanie",
+    "kind": "shopping",
+    "title": "Burger King: free Snoopy beanies, live 12/14",
+    "url": "https://www.doctorofcredit.com/burger-king-100000-free-snoopy-beanies-live-12-14-3pm-et/",
+    "source": "doctorofcredit",
+    "published": "2026-12-11",
+    "added": "2026-12-11",
+    "expires": "2026-12-14",
+    "card_id": null,
+    "issuer": null
+  },
+  {
+    "id": "doc-2026-12-11-walgreens-free-8x10-print",
+    "kind": "shopping",
+    "title": "Walgreens: free 8x10 photo print with promo code",
+    "url": "https://www.doctorofcredit.com/walgreens-free-8x10-photo-print-with-promo-code-eightdec/",
+    "source": "doctorofcredit",
+    "published": "2026-12-11",
+    "added": "2026-12-11",
+    "expires": null,
+    "card_id": null,
+    "issuer": null
+  },
+  {
+    "id": "doc-2026-12-10-amex-offers-starbucks-5-off-25",
+    "kind": "card_linked",
+    "title": "Amex Offers: $5 off $25 Starbucks eGift card",
+    "url": "https://www.doctorofcredit.com/amex-offers-5-off-25-starbucks-egiftcard/",
+    "source": "doctorofcredit",
+    "published": "2026-12-10",
+    "added": "2026-12-11",
+    "expires": null,
+    "card_id": null,
+    "issuer": "amex"
+  },
+  {
+    "id": "doc-2026-12-10-boa-business-unlimited-cash-1000",
+    "kind": "card_offer",
+    "title": "Bank of America Business Advantage Unlimited Cash: $1,000 bonus after $10,000 spend (YMMV)",
+    "url": "https://www.doctorofcredit.com/bank-of-america-business-advantage-unlimited-cash-rewards-1000-signup-bonus-with-10000-spend/",
+    "source": "doctorofcredit",
+    "published": "2026-12-10",
+    "added": "2026-12-11",
+    "expires": null,
+    "card_id": null,
+    "issuer": "bank_of_america"
+  },
+  {
+    "id": "doc-2026-12-10-inkind-referral-50-25",
+    "kind": "shopping",
+    "title": "inKind referral bonus raised to $50/$25 through 12/13",
+    "url": "https://www.doctorofcredit.com/inkind-referral-bonus-increased-to-50-25/",
+    "source": "doctorofcredit",
+    "published": "2026-12-10",
+    "added": "2026-12-11",
+    "expires": "2026-12-13",
+    "card_id": null,
+    "issuer": null
+  },
+  {
+    "id": "doc-2026-12-10-jimmybar-free-pack",
+    "kind": "shopping",
+    "title": "Free 4-pack of JiMMYBAR protein bars",
+    "url": "https://www.doctorofcredit.com/free-4-pack-of-jimmybar-protein-creatine/",
+    "source": "doctorofcredit",
+    "published": "2026-12-10",
+    "added": "2026-12-11",
+    "expires": null,
+    "card_id": null,
+    "issuer": null
+  },
+  {
     "id": "doc-2026-12-10-last-bottle-wine-referral",
     "kind": "shopping",
     "title": "Last Bottle Wines: free wine via referral, 12/10-12/11",
@@ -7,6 +79,18 @@
     "source": "doctorofcredit",
     "published": "2026-12-10",
     "added": "2026-12-10",
+    "expires": null,
+    "card_id": null,
+    "issuer": null
+  },
+  {
+    "id": "doc-2026-12-10-publix-visa-gift-card-10-off",
+    "kind": "shopping",
+    "title": "Publix: $10 off a $100 Visa/Mastercard gift card",
+    "url": "https://www.doctorofcredit.com/publix-10-off-100-visa-gift-card-2/",
+    "source": "doctorofcredit",
+    "published": "2026-12-10",
+    "added": "2026-12-11",
     "expires": null,
     "card_id": null,
     "issuer": null

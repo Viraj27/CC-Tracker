@@ -18,7 +18,7 @@ annual_fee:
   last_verified: 2026-06-08
   verified: false
   source_type: community
-  note: "Not confirmed on 2026-11-14: the product page redirects to American Express's card list, which does not show the Green Card. Amount is from credit-card-bonuses-api 2026-06-08."
+  note: "Not confirmed on 2026-12-11: the product page redirects to American Express's card list, which does not show the Green Card. Amount is from credit-card-bonuses-api 2026-06-08."
 public_offer:
   bonus: 40000
   unit: points

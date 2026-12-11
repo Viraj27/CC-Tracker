@@ -18,7 +18,7 @@ annual_fee:
   last_verified: 2026-06-08
   verified: false
   source_type: community
-  note: "Not confirmed on 2026-11-14: the product page redirects to U.S. Bank's card list, which does not show this card. Amount is from credit-card-bonuses-api 2026-06-08."
+  note: "Not confirmed on 2026-12-11: the product page redirects to U.S. Bank's card list, which does not show this card. Amount is from credit-card-bonuses-api 2026-06-08."
 public_offer:
   bonus: 250
   unit: usd
