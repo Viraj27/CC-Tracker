@@ -1,5 +1,17 @@
 [
   {
+    "id": "doc-2026-12-12-zaxbys-free-milkshake",
+    "kind": "shopping",
+    "title": "Zaxby's: free milkshake with promo code, 12/12 only",
+    "url": "https://www.doctorofcredit.com/zaxbys-free-milkshake-with-promo-code-freeshake-12-12-only/",
+    "source": "doctorofcredit",
+    "published": "2026-12-12",
+    "added": "2026-12-12",
+    "expires": "2026-12-12",
+    "card_id": null,
+    "issuer": null
+  },
+  {
     "id": "doc-2026-12-11-burger-king-snoopy-beanie",
     "kind": "shopping",
     "title": "Burger King: free Snoopy beanies, live 12/14",
@@ -7,6 +19,66 @@
     "source": "doctorofcredit",
     "published": "2026-12-11",
     "added": "2026-12-11",
+    "expires": "2026-12-14",
+    "card_id": null,
+    "issuer": null
+  },
+  {
+    "id": "doc-2026-12-11-chase-sapphire-reserve-business-200k",
+    "kind": "card_offer",
+    "title": "Chase Sapphire Reserve Business: 200,000 points, $795 annual fee",
+    "url": "https://www.doctorofcredit.com/chase-sapphire-reserve-business-200k-point-sign-up-bonus-795-annual-fee/",
+    "source": "doctorofcredit",
+    "published": "2026-12-11",
+    "added": "2026-12-12",
+    "expires": null,
+    "card_id": "chase-sapphire-reserve-business",
+    "issuer": "chase",
+    "offer": {
+      "bonus": 200000,
+      "unit": "points",
+      "min_spend": 30000,
+      "days": 90
+    }
+  },
+  {
+    "id": "doc-2026-12-11-citi-costco-75-bonus",
+    "kind": "card_offer",
+    "title": "Citi Costco card: $75 bonus after $1,500 spend",
+    "url": "https://www.doctorofcredit.com/citi-costco-credit-card-75-signup-bonus/",
+    "source": "doctorofcredit",
+    "published": "2026-12-11",
+    "added": "2026-12-12",
+    "expires": null,
+    "card_id": null,
+    "issuer": "citi",
+    "offer": {
+      "bonus": 75,
+      "unit": "usd",
+      "min_spend": 1500,
+      "days": 90
+    }
+  },
+  {
+    "id": "doc-2026-12-11-moonpig-free-christmas-card",
+    "kind": "shopping",
+    "title": "Moonpig: free Christmas card with promo code, free shipping",
+    "url": "https://www.doctorofcredit.com/moonpig-free-christmas-card-with-promo-code-freebie-free-shipping/",
+    "source": "doctorofcredit",
+    "published": "2026-12-11",
+    "added": "2026-12-12",
+    "expires": null,
+    "card_id": null,
+    "issuer": null
+  },
+  {
+    "id": "doc-2026-12-11-rakuten-spend-100-get-50",
+    "kind": "shopping",
+    "title": "Rakuten portal: spend $100, get $50 back (YMMV)",
+    "url": "https://www.doctorofcredit.com/ymmv-rakuten-shopping-portal-spend-100-get-50-back-ends-12-14-26/",
+    "source": "doctorofcredit",
+    "published": "2026-12-11",
+    "added": "2026-12-12",
     "expires": "2026-12-14",
     "card_id": null,
     "issuer": null
@@ -276,18 +348,6 @@
     "issuer": null
   },
   {
-    "id": "doc-2026-12-07-7eleven-gas-discount",
-    "kind": "shopping",
-    "title": "7-Eleven/Speedway: $0.50 off per gallon on the 7th and 11th each month",
-    "url": "https://www.doctorofcredit.com/7-eleven-0-5-off-per-gallon-on-7th-11th-each-month-through-7-11-26/",
-    "source": "doctorofcredit",
-    "published": "2026-12-07",
-    "added": "2026-12-07",
-    "expires": "2026-12-11",
-    "card_id": null,
-    "issuer": null
-  },
-  {
     "id": "doc-2026-12-07-kroger-credit-card-150",
     "kind": "card_offer",
     "title": "New Kroger credit card: $150 bonus, no annual fee",
@@ -320,18 +380,6 @@
     "published": "2026-12-06",
     "added": "2026-12-07",
     "expires": null,
-    "card_id": null,
-    "issuer": null
-  },
-  {
-    "id": "doc-2026-12-06-dollar-general-giftcards-15",
-    "kind": "shopping",
-    "title": "Dollar General: 15% off select gift cards",
-    "url": "https://www.doctorofcredit.com/12-11-dollar-general-15-off-giftcards-for-starbucks-mcdonalds-ulta-more/",
-    "source": "doctorofcredit",
-    "published": "2026-12-06",
-    "added": "2026-12-07",
-    "expires": "2026-12-11",
     "card_id": null,
     "issuer": null
   },
