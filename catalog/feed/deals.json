@@ -1,15 +1,51 @@
 [
   {
-    "id": "doc-2026-12-12-zaxbys-free-milkshake",
+    "id": "doc-2026-12-12-aisle-aislemas",
     "kind": "shopping",
-    "title": "Zaxby's: free milkshake with promo code, 12/12 only",
-    "url": "https://www.doctorofcredit.com/zaxbys-free-milkshake-with-promo-code-freeshake-12-12-only/",
+    "title": "Aisle: Aislemas daily free-after-rebate deals",
+    "url": "https://www.doctorofcredit.com/aisle-aislemas-12-days-of-free-after-rebates/",
     "source": "doctorofcredit",
     "published": "2026-12-12",
-    "added": "2026-12-12",
-    "expires": "2026-12-12",
+    "added": "2026-12-13",
+    "expires": null,
     "card_id": null,
     "issuer": null
+  },
+  {
+    "id": "doc-2026-12-12-amazon-baby-care-credit",
+    "kind": "shopping",
+    "title": "Amazon: promo credit on baby care purchase",
+    "url": "https://www.doctorofcredit.com/amazon-get-30-credit-with-100-purchase-of-baby-care-items-diapers-wipes-etc/",
+    "source": "doctorofcredit",
+    "published": "2026-12-12",
+    "added": "2026-12-13",
+    "expires": null,
+    "card_id": null,
+    "issuer": null
+  },
+  {
+    "id": "doc-2026-12-12-cash-app-cash-boosts",
+    "kind": "card_linked",
+    "title": "Cash App card: new Cash Boosts on categories and merchants",
+    "url": "https://www.doctorofcredit.com/square-cash-debit-card-cash-boost-get-cash-back-on-categories-specific-merchants/",
+    "source": "doctorofcredit",
+    "published": "2026-12-12",
+    "added": "2026-12-13",
+    "expires": null,
+    "card_id": null,
+    "issuer": null
+  },
+  {
+    "id": "doc-2026-12-12-chase-hyatt-free-nights",
+    "kind": "card_offer",
+    "title": "Chase World of Hyatt: free night certificates offer (category 1-4)",
+    "url": "https://www.doctorofcredit.com/chase-hyatt-credit-card-4-free-night-certificates-category-1-4/",
+    "source": "doctorofcredit",
+    "published": "2026-12-12",
+    "added": "2026-12-13",
+    "expires": null,
+    "card_id": "chase-world-of-hyatt",
+    "issuer": "chase"
   },
   {
     "id": "doc-2026-12-11-burger-king-snoopy-beanie",
