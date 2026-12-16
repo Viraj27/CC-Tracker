@@ -1,5 +1,77 @@
 [
   {
+    "id": "doc-2026-12-15-aa-doordash-miles",
+    "kind": "shopping",
+    "title": "American Airlines x DoorDash: 1x AA miles on $20+ orders",
+    "url": "https://www.doctorofcredit.com/american-airlines-doordash-launch-partnership-earn-1x-aa-miles-on-20-orders/",
+    "source": "doctorofcredit",
+    "published": "2026-12-15",
+    "added": "2026-12-16",
+    "expires": null,
+    "card_id": null,
+    "issuer": null
+  },
+  {
+    "id": "doc-2026-12-15-citi-offers-marriott",
+    "kind": "card_linked",
+    "title": "Citi Offers (targeted): 10% back up to $30 at Marriott hotels",
+    "url": "https://www.doctorofcredit.com/targeted-chase-offers-save-15-on-marriott-hotels-max-85-savings/",
+    "source": "doctorofcredit",
+    "published": "2026-12-15",
+    "added": "2026-12-16",
+    "expires": null,
+    "card_id": null,
+    "issuer": "citi"
+  },
+  {
+    "id": "doc-2026-12-15-evgo-15-charging-credits",
+    "kind": "shopping",
+    "title": "EVgo: $15 in EV charging credits via promo codes",
+    "url": "https://www.doctorofcredit.com/evgo-5-ev-charging-credit-with-promo-code-backtoschool5/",
+    "source": "doctorofcredit",
+    "published": "2026-12-15",
+    "added": "2026-12-16",
+    "expires": null,
+    "card_id": null,
+    "issuer": null
+  },
+  {
+    "id": "doc-2026-12-15-pnc-cash-rewards-250",
+    "kind": "card_offer",
+    "title": "PNC Cash Rewards Visa: $250 sign-up bonus in select states",
+    "url": "https://www.doctorofcredit.com/pnc-cash-rewards-visa-200-sign-up-bonus-double-cashback-first-year-select-states/",
+    "source": "doctorofcredit",
+    "published": "2026-12-15",
+    "added": "2026-12-16",
+    "expires": null,
+    "card_id": null,
+    "issuer": null
+  },
+  {
+    "id": "doc-2026-12-15-us-bank-offer-walmart",
+    "kind": "card_linked",
+    "title": "U.S. Bank offer: 5-10% back at Walmart.com (max $8)",
+    "url": "https://www.doctorofcredit.com/chase-offers-walmart-com-get-5-cashback-max-7-50/",
+    "source": "doctorofcredit",
+    "published": "2026-12-15",
+    "added": "2026-12-16",
+    "expires": null,
+    "card_id": null,
+    "issuer": "us_bank"
+  },
+  {
+    "id": "doc-2026-12-15-walgreens-free-mini-prints",
+    "kind": "shopping",
+    "title": "Walgreens: two free mini prints with a promo code",
+    "url": "https://www.doctorofcredit.com/walgreens-two-free-mini-prints-with-promo-code-2retro/",
+    "source": "doctorofcredit",
+    "published": "2026-12-15",
+    "added": "2026-12-16",
+    "expires": null,
+    "card_id": null,
+    "issuer": null
+  },
+  {
     "id": "doc-2026-12-14-amazon-baby-triple-stack",
     "kind": "shopping",
     "title": "Amazon: stackable savings on select baby items (5 + $20 + 40%)",
@@ -46,18 +118,6 @@
     "expires": null,
     "card_id": "amex-business-gold",
     "issuer": "amex"
-  },
-  {
-    "id": "doc-2026-12-14-lidl-giftcard-coupon",
-    "kind": "shopping",
-    "title": "Lidl: $20 shopping coupon with $100 select gift card purchase",
-    "url": "https://www.doctorofcredit.com/lidl-get-20-shopping-coupon-with-100-select-giftcard-purchases-11-24-11-28-12-13-12-19/",
-    "source": "doctorofcredit",
-    "published": "2026-12-14",
-    "added": "2026-12-15",
-    "expires": "2026-12-15",
-    "card_id": null,
-    "issuer": null
   },
   {
     "id": "doc-2026-12-14-newegg-lowes-egiftcard",
@@ -1632,30 +1692,6 @@
     "issuer": null
   },
   {
-    "id": "doc-2026-11-15-capital-one-shopping-klook",
-    "kind": "shopping",
-    "title": "Capital One Shopping: up to 94% back on Klook",
-    "url": "https://www.doctorofcredit.com/capital-one-shopping-up-to-40-back-on-klook/",
-    "source": "doctorofcredit",
-    "published": "2026-11-15",
-    "added": "2026-11-16",
-    "expires": null,
-    "card_id": null,
-    "issuer": null
-  },
-  {
-    "id": "doc-2026-11-15-shoprite-huggies",
-    "kind": "shopping",
-    "title": "ShopRite: $25 off $50+ on Huggies",
-    "url": "https://www.doctorofcredit.com/shoprite-25-off-50-on-huggies-products/",
-    "source": "doctorofcredit",
-    "published": "2026-11-15",
-    "added": "2026-11-16",
-    "expires": null,
-    "card_id": null,
-    "issuer": null
-  },
-  {
     "id": "doc-2026-11-15-staples-visa-gift-cards",
     "kind": "shopping",
     "title": "Staples: no purchase fee on $200 Visa gift cards through 1/2/27",
@@ -1664,18 +1700,6 @@
     "published": "2026-11-15",
     "added": "2026-11-16",
     "expires": "2027-01-02",
-    "card_id": null,
-    "issuer": null
-  },
-  {
-    "id": "doc-2026-11-15-walgreens-photo-cards",
-    "kind": "shopping",
-    "title": "Walgreens: set of 6 photo cards free with a promo code",
-    "url": "https://www.doctorofcredit.com/walgreens-set-of-6-customized-5x7-premium-photo-cards-free-with-promo-code/",
-    "source": "doctorofcredit",
-    "published": "2026-11-15",
-    "added": "2026-11-16",
-    "expires": null,
     "card_id": null,
     "issuer": null
   }
