@@ -1,5 +1,53 @@
 [
   {
+    "id": "doc-2026-12-23-apple-card-300-signup",
+    "kind": "card_offer",
+    "title": "Apple Card: targeted $300 signup bonus",
+    "url": "https://www.doctorofcredit.com/targeted-apple-card-300-signup-bonus/",
+    "source": "doctorofcredit",
+    "published": "2026-12-23",
+    "added": "2026-12-24",
+    "expires": null,
+    "card_id": null,
+    "issuer": null
+  },
+  {
+    "id": "doc-2026-12-23-cashstar-best-buy-5-off",
+    "kind": "shopping",
+    "title": "Cashstar: 5% off Best Buy eGift cards, max $500",
+    "url": "https://www.doctorofcredit.com/cashstar-5-off-best-buy-egiftcards-max-500-giftcard-purchase/",
+    "source": "doctorofcredit",
+    "published": "2026-12-23",
+    "added": "2026-12-24",
+    "expires": null,
+    "card_id": null,
+    "issuer": null
+  },
+  {
+    "id": "doc-2026-12-23-expressvpn-topcashback",
+    "kind": "shopping",
+    "title": "ExpressVPN: 120-135% back via TopCashback or Shopback",
+    "url": "https://www.doctorofcredit.com/topcashback-120-back-on-expressvpn/",
+    "source": "doctorofcredit",
+    "published": "2026-12-23",
+    "added": "2026-12-24",
+    "expires": null,
+    "card_id": null,
+    "issuer": null
+  },
+  {
+    "id": "doc-2026-12-23-paypal-rideshare-transit-20",
+    "kind": "shopping",
+    "title": "PayPal: targeted 20% back on rideshare and transit, up to $20",
+    "url": "https://www.doctorofcredit.com/targeted-paypal-20-back-on-rideshare-transit-purchases-up-to-20/",
+    "source": "doctorofcredit",
+    "published": "2026-12-23",
+    "added": "2026-12-24",
+    "expires": null,
+    "card_id": null,
+    "issuer": null
+  },
+  {
     "id": "doc-2026-12-22-amazon-100-visa-physical",
     "kind": "shopping",
     "title": "Amazon: $100 Visa gift card for $100, limit 1",
@@ -1138,54 +1186,6 @@
     "expires": null,
     "card_id": "capital-one-venture",
     "issuer": "capital_one"
-  },
-  {
-    "id": "doc-2026-11-23-airpods-pro-3-149",
-    "kind": "shopping",
-    "title": "AirPods Pro 3 for $149 at major retailers",
-    "url": "https://www.doctorofcredit.com/major-retailers-apple-airpods-pro-3-for-149-reg-249/",
-    "source": "doctorofcredit",
-    "published": "2026-11-23",
-    "added": "2026-11-24",
-    "expires": null,
-    "card_id": null,
-    "issuer": null
-  },
-  {
-    "id": "doc-2026-11-23-befrugal-15-3",
-    "kind": "shopping",
-    "title": "BeFrugal: spend $15, get a $3 bonus",
-    "url": "https://www.doctorofcredit.com/befrugal-spend-15-receive-3-bonus/",
-    "source": "doctorofcredit",
-    "published": "2026-11-23",
-    "added": "2026-11-24",
-    "expires": null,
-    "card_id": null,
-    "issuer": null
-  },
-  {
-    "id": "doc-2026-11-23-hbo-max-ads-5-50",
-    "kind": "shopping",
-    "title": "HBO Max Basic with ads at $5.50/mo for 12 months",
-    "url": "https://www.doctorofcredit.com/hbo-max-basic-w-ads-5-50-per-month-for-12-months-new-returning-customers/",
-    "source": "doctorofcredit",
-    "published": "2026-11-23",
-    "added": "2026-11-24",
-    "expires": null,
-    "card_id": null,
-    "issuer": null
-  },
-  {
-    "id": "doc-2026-11-23-rakuten-citi-cards",
-    "kind": "shopping",
-    "title": "Rakuten adds more Citi cards to its portal, up to $175",
-    "url": "https://www.doctorofcredit.com/rakuten-adds-more-citi-cards-to-portal/",
-    "source": "doctorofcredit",
-    "published": "2026-11-23",
-    "added": "2026-11-24",
-    "expires": null,
-    "card_id": null,
-    "issuer": "citi"
   },
   {
     "id": "doc-2026-11-18-onepay-gas-wednesday",
