@@ -240,5 +240,16 @@
     "effective": null,
     "source_url": "https://creditcards.wellsfargo.com/active-cash-credit-card/",
     "confirmed_by": "official_page"
+  },
+  {
+    "date": "2026-12-25",
+    "card_id": "chase-aeroplan",
+    "path": "annual_fee.amount",
+    "label": "Annual fee",
+    "from": "$195",
+    "to": "$95",
+    "effective": null,
+    "source_url": "https://creditcards.chase.com/travel-credit-cards/aircanada/aeroplan",
+    "confirmed_by": "official_page"
   }
 ]
