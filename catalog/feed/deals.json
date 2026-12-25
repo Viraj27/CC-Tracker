@@ -1,5 +1,41 @@
 [
   {
+    "id": "doc-2026-12-24-chase-aeroplan-card-refresh",
+    "kind": "card_offer",
+    "title": "Chase Aeroplan card refresh reported: 115,000-point bonus, higher annual fee",
+    "url": "https://www.doctorofcredit.com/chase-aeroplan-card-refresh-115000-points-bonus-195-annual-fee-keeps-pyb-adds-air-canada-benefits/",
+    "source": "doctorofcredit",
+    "published": "2026-12-24",
+    "added": "2026-12-25",
+    "expires": null,
+    "card_id": "chase-aeroplan",
+    "issuer": "chase"
+  },
+  {
+    "id": "doc-2026-12-24-giftcards-com-one4all-5-off",
+    "kind": "shopping",
+    "title": "Giftcards.com: 5% off select One4All gift cards",
+    "url": "https://www.doctorofcredit.com/giftcards-com-5-off-select-one4all-giftcards/",
+    "source": "doctorofcredit",
+    "published": "2026-12-24",
+    "added": "2026-12-25",
+    "expires": null,
+    "card_id": null,
+    "issuer": null
+  },
+  {
+    "id": "doc-2026-12-24-uber-third-party-gift-cards",
+    "kind": "shopping",
+    "title": "Uber now sells third-party gift cards, with 15% off Uber and Hotels.com",
+    "url": "https://www.doctorofcredit.com/uber-now-sells-third-party-gift-cards-plus-15-off-uber-hotels-com-more/",
+    "source": "doctorofcredit",
+    "published": "2026-12-24",
+    "added": "2026-12-25",
+    "expires": null,
+    "card_id": null,
+    "issuer": null
+  },
+  {
     "id": "doc-2026-12-23-apple-card-300-signup",
     "kind": "card_offer",
     "title": "Apple Card: targeted $300 signup bonus",
@@ -128,18 +164,6 @@
     "published": "2026-12-22",
     "added": "2026-12-23",
     "expires": null,
-    "card_id": null,
-    "issuer": null
-  },
-  {
-    "id": "doc-2026-12-22-safeway-zift-10x-points",
-    "kind": "shopping",
-    "title": "Safeway: 10x points on select Zift gift cards, 12/22 to 12/24",
-    "url": "https://www.doctorofcredit.com/safeway-get-12x-points-on-zift-zillions/",
-    "source": "doctorofcredit",
-    "published": "2026-12-22",
-    "added": "2026-12-23",
-    "expires": "2026-12-24",
     "card_id": null,
     "issuer": null
   },
@@ -1150,42 +1174,6 @@
     "expires": null,
     "card_id": null,
     "issuer": null
-  },
-  {
-    "id": "doc-2026-11-24-airtag-18",
-    "kind": "shopping",
-    "title": "Apple AirTag 2nd gen single pack for $18 at major retailers",
-    "url": "https://www.doctorofcredit.com/major-retailers-apple-airtag-2nd-gen-for-18/",
-    "source": "doctorofcredit",
-    "published": "2026-11-24",
-    "added": "2026-11-24",
-    "expires": null,
-    "card_id": null,
-    "issuer": null
-  },
-  {
-    "id": "doc-2026-11-24-amex-offers-shoprite",
-    "kind": "card_linked",
-    "title": "Amex Offers: ShopRite, spend $85 get $10 back",
-    "url": "https://www.doctorofcredit.com/amex-offers-shoprite-spend-85-get-10-back/",
-    "source": "doctorofcredit",
-    "published": "2026-11-24",
-    "added": "2026-11-24",
-    "expires": null,
-    "card_id": null,
-    "issuer": "amex"
-  },
-  {
-    "id": "doc-2026-11-24-capital-one-venture-75k",
-    "kind": "card_offer",
-    "title": "Capital One Venture: 75,000 miles + $300 travel credit, ending soon",
-    "url": "https://www.doctorofcredit.com/capital-one-venture-rewards-75000-points-300-travel-credit/",
-    "source": "doctorofcredit",
-    "published": "2026-11-24",
-    "added": "2026-11-24",
-    "expires": null,
-    "card_id": "capital-one-venture",
-    "issuer": "capital_one"
   },
   {
     "id": "doc-2026-11-18-onepay-gas-wednesday",
