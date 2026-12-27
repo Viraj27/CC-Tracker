@@ -18,13 +18,15 @@ const args = process.argv.slice(2);
 const { values } = parseArgs({
   args,
   strict: false,
-  options: { port: { type: "string" }, "persist-to": { type: "string" } },
+  options: { port: { type: "string" }, ip: { type: "string" }, "persist-to": { type: "string" } },
 });
 const port = Number(values.port ?? 8787);
+// Where to look for the server: loopback, unless --ip names one particular address.
+const hosts = [undefined, "*", "0.0.0.0", "::", "localhost"].includes(values.ip) ? ["127.0.0.1", "::1"] : [String(values.ip)];
 const maxHours = Number(process.env.PREVIEW_MAX_HOURS ?? 4);
 const startSeconds = Number(process.env.PREVIEW_START_SECONDS ?? 120); // for the server alone, after the build
-if (!Number.isInteger(port) || !(maxHours > 0) || !(startSeconds > 0)) {
-  console.error("preview: --port must be a whole number; PREVIEW_MAX_HOURS and PREVIEW_START_SECONDS must be above 0.");
+if (!Number.isInteger(port) || port < 1 || port > 65535 || !(maxHours > 0) || !(startSeconds > 0)) {
+  console.error("preview: --port must be from 1 to 65535; PREVIEW_MAX_HOURS and PREVIEW_START_SECONDS must be above 0.");
   process.exit(1);
 }
 
@@ -45,7 +47,7 @@ for (const [name, code] of [["SIGINT", 130], ["SIGTERM", 143], ["SIGHUP", 129]])
   process.on(name, () => void stop(`got ${name}`, code));
 }
 
-/** False only when both loopback addresses refuse the connection: a busy server still counts as listening. */
+/** False only when every address refuses the connection: a busy server still counts as listening. */
 async function listening() {
   const open = (host) =>
     new Promise((resolve) => {
@@ -58,7 +60,7 @@ async function listening() {
       socket.on("connect", () => done(true));
       socket.on("error", () => done(false));
     });
-  return (await Promise.all(["127.0.0.1", "::1"].map(open))).includes(true);
+  return (await Promise.all(hosts.map(open))).includes(true);
 }
 
 let servingSince = 0;
@@ -92,13 +94,15 @@ for (const [command, commandArgs] of [
   ["npm", ["run", "cf:migrate:local", "--", ...persist]],
 ]) {
   if (stopping) break;
-  group = startGroup(command, commandArgs);
+  group = await startGroup(command, commandArgs);
+  if (stopping) await group.stop(); // the signal came while it was starting
   const code = await group.exited;
   if (code !== 0) await stop(`${command} ${commandArgs.slice(0, 2).join(" ")} failed`, code);
   await group.stop(); // helpers that outlived the step
 }
 if (!stopping) {
   servingSince = Date.now();
-  group = startGroup(path.join(process.cwd(), "node_modules", ".bin", "opennextjs-cloudflare"), ["preview", ...args]);
+  group = await startGroup(path.join(process.cwd(), "node_modules", ".bin", "opennextjs-cloudflare"), ["preview", ...args]);
+  if (stopping) await group.stop();
   await stop("the server exited", await group.exited);
 }
