@@ -2,17 +2,17 @@
 //
 // Why not call `opennextjs-cloudflare preview` directly: it blocks in spawnSync, so SIGTERM doesn't
 // stop it, and killing whatever listens on the port only stops workerd listening. Either way wrangler
-// and its helpers (over 1 GB) keep running unseen. This script stops the whole tree when:
-//   - it gets Ctrl-C, SIGTERM or SIGHUP, or the npm process that started it is gone
-//   - the port stops listening (someone ran `lsof -ti:8787 | xargs kill`)
+// and its helpers (over 1 GB) keep running unseen. This script stops everything it started when:
+//   - it gets Ctrl-C, SIGTERM or SIGHUP, is killed outright, or the npm process that started it is gone
+//   - a step ends or dies
+//   - the port stops listening (someone ran `lsof -ti:8787 | xargs kill`), or never starts to
 //   - it has run for PREVIEW_MAX_HOURS (default 4), in case it was forgotten
 //
 //   npm run preview -- --port 8799 --persist-to <dir>     (extra arguments go to `wrangler dev`)
-import { spawn } from "node:child_process";
 import net from "node:net";
 import path from "node:path";
 import { parseArgs } from "node:util";
-import { descendants, stopTree } from "./process-tree.mjs";
+import { startGroup } from "./process-group.mjs";
 
 const args = process.argv.slice(2);
 const { values } = parseArgs({
@@ -22,23 +22,22 @@ const { values } = parseArgs({
 });
 const port = Number(values.port ?? 8787);
 const maxHours = Number(process.env.PREVIEW_MAX_HOURS ?? 4);
-if (!Number.isInteger(port) || !(maxHours > 0)) {
-  console.error("preview: --port must be a whole number and PREVIEW_MAX_HOURS must be above 0.");
+const startSeconds = Number(process.env.PREVIEW_START_SECONDS ?? 120); // for the server alone, after the build
+if (!Number.isInteger(port) || !(maxHours > 0) || !(startSeconds > 0)) {
+  console.error("preview: --port must be a whole number; PREVIEW_MAX_HOURS and PREVIEW_START_SECONDS must be above 0.");
   process.exit(1);
 }
 
-const bin = (name) => path.join(process.cwd(), "node_modules", ".bin", name);
 const parent = process.ppid;
 const deadline = Date.now() + maxHours * 3_600_000;
-let child;
-let known = []; // the server's processes at the last check
+let group;
 let stopping = false;
 
 async function stop(reason, code) {
   if (stopping) return;
   stopping = true;
-  console.log(`preview: ${reason}; stopping the server and everything it started.`);
-  if (child) await stopTree(child.pid, { known });
+  console.log(`preview: ${reason}; stopping everything it started.`);
+  await group?.stop();
   process.exit(code);
 }
 
@@ -46,18 +45,7 @@ for (const [name, code] of [["SIGINT", 130], ["SIGTERM", 143], ["SIGHUP", 129]])
   process.on(name, () => void stop(`got ${name}`, code));
 }
 
-function run(command, commandArgs) {
-  return new Promise((resolve) => {
-    child = spawn(command, commandArgs, { stdio: "inherit" });
-    child.on("error", (e) => {
-      console.error(`preview: ${e.message}`);
-      resolve(1);
-    });
-    child.on("exit", (code) => resolve(code ?? 1));
-  });
-}
-
-/** False only when the connection is refused on both loopback addresses: a busy server still counts as listening. */
+/** False only when both loopback addresses refuse the connection: a busy server still counts as listening. */
 async function listening() {
   const open = (host) =>
     new Promise((resolve) => {
@@ -73,22 +61,23 @@ async function listening() {
   return (await Promise.all(["127.0.0.1", "::1"].map(open))).includes(true);
 }
 
-let serving = false;
+let servingSince = 0;
 let seenUp = false;
 let misses = 0;
 async function watch() {
   if (process.ppid !== parent) return stop("the process that started it is gone", 1);
   if (Date.now() > deadline) return stop(`ran for ${maxHours} h (PREVIEW_MAX_HOURS)`, 0);
-  if (serving) {
-    if (child.exitCode === null && child.signalCode === null) known = descendants(child.pid);
+  if (servingSince) {
     if (await listening()) {
       seenUp = true;
       misses = 0;
     } else if (seenUp && ++misses >= 3) {
       return stop(`port ${port} stopped listening`, 0);
+    } else if (!seenUp && Date.now() > servingSince + startSeconds * 1000) {
+      return stop(`port ${port} wasn't listening after ${startSeconds} s (PREVIEW_START_SECONDS)`, 1);
     }
   }
-  setTimeout(watch, 2000);
+  setTimeout(watch, 1000);
 }
 
 if (await listening()) {
@@ -98,16 +87,18 @@ if (await listening()) {
 void watch();
 
 const persist = values["persist-to"] ? ["--persist-to", String(values["persist-to"])] : [];
-const steps = [
+for (const [command, commandArgs] of [
   ["npm", ["run", "cf:build"]],
   ["npm", ["run", "cf:migrate:local", "--", ...persist]],
-];
-for (const [command, commandArgs] of steps) {
-  const code = await run(command, commandArgs);
-  if (stopping) await new Promise(() => {}); // stop() exits the process
-  if (code !== 0) process.exit(code);
+]) {
+  if (stopping) break;
+  group = startGroup(command, commandArgs);
+  const code = await group.exited;
+  if (code !== 0) await stop(`${command} ${commandArgs.slice(0, 2).join(" ")} failed`, code);
+  await group.stop(); // helpers that outlived the step
 }
-serving = true;
-const code = await run(bin("opennextjs-cloudflare"), ["preview", ...args]);
-// If only the wrapper died (kill -9), wrangler is still running: stop that too.
-await stop("the server exited", code);
+if (!stopping) {
+  servingSince = Date.now();
+  group = startGroup(path.join(process.cwd(), "node_modules", ".bin", "opennextjs-cloudflare"), ["preview", ...args]);
+  await stop("the server exited", await group.exited);
+}

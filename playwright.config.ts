@@ -22,9 +22,10 @@ const workersServer = {
   url: "http://localhost:8788",
   timeout: 300_000, // includes the Worker build
   reuseExistingServer: false,
-  env: { CATALOG_DIR: ".e2e-catalog" },
+  // The Worker uses D1, but building it also migrates the SQLite database: keep that off the real one.
+  env: { DATABASE_URL: "file:./e2e-smoke.db", CATALOG_DIR: ".e2e-catalog" },
   // Let scripts/preview.mjs stop wrangler and workerd before Playwright resorts to SIGKILL.
-  gracefulShutdown: { signal: "SIGTERM" as const, timeout: 10_000 },
+  gracefulShutdown: { signal: "SIGTERM" as const, timeout: 15_000 },
 };
 
 export default defineConfig({
