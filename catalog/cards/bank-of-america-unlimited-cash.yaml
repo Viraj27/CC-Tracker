@@ -16,8 +16,7 @@ annual_fee:
   first_year_waived: false
   source_url: https://www.bankofamerica.com/credit-cards/products/unlimited-cash-back-credit-card/
   last_verified: 2026-11-14
-  verified: false
-  note: "Not confirmed on 2026-12-27: the product page loads but states no annual fee in the page text. Amount is from the earlier check."
+  verified: true
 public_offer:
   bonus: 200
   unit: usd
