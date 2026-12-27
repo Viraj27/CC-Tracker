@@ -51,9 +51,10 @@ Other scripts:
 |---|---|
 | `npm run typecheck` | TypeScript check |
 | `npm run catalog:check` | Validate `catalog/` and print a provenance summary |
-| `npm run test:e2e` | Playwright end-to-end tests (throwaway DB), incl. touch swipes (`e2e/app-pass.spec.ts`) and WCAG contrast in both themes (`e2e/contrast.spec.ts`). To use an existing Chromium, set `PW_CHROMIUM_PATH=/path/to/chrome`. The run uses a copy of the catalog with a made-up feed (`e2e/feedFixture.ts`). Against the Workers build: `npx tsx scripts/e2e-catalog.ts .e2e-catalog`, then `CATALOG_DIR=.e2e-catalog npm run preview`, then `E2E_BASE_URL=http://localhost:8787 npm run test:e2e`. `SCREENSHOTS=1 npm run test:e2e -- screenshots` regenerates `docs/screenshots/` |
+| `npm run test:e2e` | Playwright end-to-end tests (throwaway DB), incl. touch swipes (`e2e/app-pass.spec.ts`) and WCAG contrast in both themes (`e2e/contrast.spec.ts`). To use an existing Chromium, set `PW_CHROMIUM_PATH=/path/to/chrome`. The run uses a copy of the catalog with a made-up feed (`e2e/feedFixture.ts`). `SCREENSHOTS=1 npm run test:e2e -- screenshots` regenerates `docs/screenshots/` |
+| `npm run test:e2e:workers` | The same tests against the Workers build (workerd + a throwaway local D1, port 8788). Builds, starts and stops its own server, so don't start one by hand for this |
 | `npm run build && npm start` | Production build (Node) |
-| `npm run preview` | Build the Cloudflare Worker and run it locally in workerd against a local D1 (http://localhost:8787) |
+| `npm run preview` | Build the Cloudflare Worker and run it locally in workerd against a local D1 (http://localhost:8787). Stop it with Ctrl-C or by sending SIGTERM; it also stops itself, with all its helper processes, if the port is killed or after 4 hours (`PREVIEW_MAX_HOURS`) |
 | `npm run cf:build` | Build the Worker bundle only (`.open-next/`) |
 | `npm run cf:migrate:local` / `cf:migrate:remote` | Apply `prisma/migrations` to the local / hosted D1 |
 | `npm run cf:d1:ensure`, `npm run cf:deploy` | Used by CI to deploy (see [`docs/DEPLOY.md`](docs/DEPLOY.md)) |

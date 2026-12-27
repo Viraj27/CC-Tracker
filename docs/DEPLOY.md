@@ -160,7 +160,7 @@ The catalog is bundled at build time, so a change needs a deploy (push to `main`
 ## Local development (unchanged from v1)
 
 - `npm run dev` uses **local SQLite** (`prisma/cc-tracker.db`) under Node, exactly as in v1. You don't need a Cloudflare account, wrangler login or network.
-- `npm run preview` builds the Worker and runs it locally in the real Workers runtime (workerd) against a **local D1** in `.wrangler/state/` (gitignored), after applying the migrations to it. Open http://localhost:8787. Useful before pushing changes that might behave differently on Workers. To run the Playwright smoke tests against it: `E2E_BASE_URL=http://localhost:8787 npm run test:e2e`.
+- `npm run preview` builds the Worker and runs it locally in the real Workers runtime (workerd) against a **local D1** in `.wrangler/state/` (gitignored), after applying the migrations to it. Open http://localhost:8787. Useful before pushing changes that might behave differently on Workers. It stops itself after 4 hours (`PREVIEW_MAX_HOURS`). To run the Playwright tests on the Workers runtime, use `npm run test:e2e:workers`, which starts and stops its own server.
 - `npm test` runs the storage tests against both local SQLite and a local D1 (`wrangler d1 migrations apply --local` plus Prisma's D1 adapter). This needs no Cloudflare account.
 
 ## Limits worth knowing (Workers Free plan)
