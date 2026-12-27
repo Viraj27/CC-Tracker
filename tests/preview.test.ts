@@ -7,6 +7,7 @@ import fs from "node:fs";
 import net from "node:net";
 import os from "node:os";
 import path from "node:path";
+import { pathToFileURL } from "node:url";
 import { afterEach, beforeEach, expect, it } from "vitest";
 // @ts-expect-error -- plain .mjs script without types
 import { startGroup } from "../scripts/process-group.mjs";
@@ -143,3 +144,36 @@ it.each(["/bin/sh", "/bin/dash"].filter((shell) => fs.existsSync(shell)))(
     await gone("helper");
   },
 );
+
+// Write 1 gives the watcher the group id, write 2 lets the command run.
+it.each([1, 2])("killed while starting a command, before write %i: the command never runs", { timeout: 20_000 }, async (n) => {
+  const file = path.join(dir, "ran");
+  const code = `
+    const { Socket } = await import("node:net");
+    const { startGroup } = await import(${JSON.stringify(pathToFileURL(path.resolve(__dirname, "../scripts/process-group.mjs")).href)});
+    const write = Socket.prototype.write;
+    let writes = 0;
+    Socket.prototype.write = function (...args) {
+      if (++writes === ${n}) process.kill(process.pid, "SIGKILL");
+      return write.apply(this, args);
+    };
+    await startGroup("/usr/bin/touch", [${JSON.stringify(file)}]);
+    setInterval(() => {}, 1000);`;
+  supervisor = spawn(process.execPath, ["--input-type=module", "-e", code], { stdio: "ignore" });
+  const signal = await new Promise((resolve) => supervisor!.once("exit", (_code, s) => resolve(s)));
+  expect(signal).toBe("SIGKILL");
+  await new Promise((resolve) => setTimeout(resolve, 1000));
+  expect(fs.existsSync(file)).toBe(false);
+});
+
+it("a killed watcher takes the command with it", { timeout: 20_000 }, async () => {
+  // A stand-in shell: runs the command's gate normally, but as the watcher it takes the id and dies.
+  const shell = path.join(dir, "shell");
+  fs.writeFileSync(shell, `#!/bin/sh\ncase "$2" in *trap*) read -r _; sleep 1; kill -9 $$ ;; esac\nexec /bin/sh "$@"\n`, { mode: 0o755 });
+  const group = await startGroup(process.execPath, ["-e", "setInterval(() => {}, 1000)"], { shell });
+  groups.push(group.pid);
+  expect(alive(group.pid)).toBe(true);
+  await group.exited;
+  await group.stop();
+  expect(alive(group.pid)).toBe(false);
+});

@@ -18,24 +18,29 @@ kill -KILL "-$group" 2>/dev/null
 exit 0
 `;
 
+// Becomes the command once told to on fd 3; ends instead if that pipe closes first.
+const GATE = `read -r _ <&3 || exit 1; exec 3<&-; exec "$@"`;
+
 /**
  * Start `command` in its own process group. Members stay in the group even when the process that started
  * them dies, so nothing has to be tracked by pid. A separate watcher does the stopping: the pipe to it
  * closes when `stop()` is called and also when this process dies in any way, `kill -9` included.
+ * The command only runs once the watcher has its group id, so at no point does it run unwatched.
  */
 export async function startGroup(command, args, { shell = "/bin/sh" } = {}) {
-  // The watcher comes first: without one, the command must not start.
   const watcher = spawn(shell, ["-c", WATCHER], { stdio: ["pipe", "ignore", "ignore"], detached: true });
-  const stopped = new Promise((resolve) => watcher.on("exit", resolve));
+  const watcherExit = new Promise((resolve) => watcher.on("exit", resolve));
   await new Promise((resolve, reject) => {
     watcher.on("spawn", resolve);
     watcher.on("error", reject);
   });
-  watcher.stdin.on("error", () => {}); // the watcher is gone; `stopped` resolves
+  watcher.stdin.on("error", () => {}); // reported by the write below, or by watcherExit
 
   // No stdin: outside the terminal's foreground group it isn't usable. Ctrl-C reaches our own process instead.
-  const child = spawn(command, args, { stdio: ["ignore", "inherit", "inherit"], detached: true });
-  if (child.pid) watcher.stdin.write(`${child.pid}\n`);
+  const child = spawn(shell, ["-c", GATE, "sh", command, ...args], {
+    stdio: ["ignore", "inherit", "inherit", "pipe"],
+    detached: true,
+  });
   const exited = new Promise((resolve) => {
     child.on("error", (e) => {
       console.error(`${command}: ${e.message}`);
@@ -43,11 +48,30 @@ export async function startGroup(command, args, { shell = "/bin/sh" } = {}) {
     });
     child.on("exit", (code) => resolve(code ?? 1));
   });
+  const gate = child.stdio[3];
+  gate?.on("error", () => {}); // the command is gone; `exited` resolves
+  if (child.pid) {
+    const failed = await new Promise((resolve) => watcher.stdin.write(`${child.pid}\n`, resolve));
+    if (!failed) gate.write("go\n");
+    gate.end();
+  }
+
+  let stopping = false;
+  const stopped = watcherExit.then((code) => {
+    // Only the watcher may be missing here: if it was killed, stop the group without it.
+    if ((stopping && code === 0) || !child.pid) return;
+    try {
+      process.kill(-child.pid, "SIGKILL");
+    } catch {
+      // nothing left
+    }
+  });
   return {
     pid: child.pid,
     exited,
     /** Stop whatever is left of the group; resolves once it is gone. */
     stop: async () => {
+      stopping = true;
       watcher.stdin.end();
       await stopped;
     },
