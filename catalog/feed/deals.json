@@ -1,5 +1,77 @@
 [
   {
+    "id": "doc-2026-12-30-citi-strata-elite-75k",
+    "kind": "card_offer",
+    "title": "Citi Strata Elite: 75,000-point bonus plus Rakuten cashback reported",
+    "url": "https://www.doctorofcredit.com/citi-strata-elite-signup-bonus-75000-points-300-rakuten-cashback-triple-dip-opportunity/",
+    "source": "doctorofcredit",
+    "published": "2026-12-30",
+    "added": "2026-12-30",
+    "expires": null,
+    "card_id": "citi-strata-elite",
+    "issuer": "citi"
+  },
+  {
+    "id": "doc-2026-12-30-rakuten-more-citi-cards",
+    "kind": "shopping",
+    "title": "Rakuten adds more Citi cards to its portal, up to $375",
+    "url": "https://www.doctorofcredit.com/rakuten-adds-more-citi-cards-to-portal/",
+    "source": "doctorofcredit",
+    "published": "2026-12-30",
+    "added": "2026-12-30",
+    "expires": null,
+    "card_id": null,
+    "issuer": "citi"
+  },
+  {
+    "id": "doc-2026-12-29-amazon-household-15-credit",
+    "kind": "shopping",
+    "title": "Amazon: $15 credit on $50 of household products, stackable",
+    "url": "https://www.doctorofcredit.com/amazon-20-off-80-pg-products-stack-with-15-pg-rebate-bounty-tide-pampers-cascade-more/",
+    "source": "doctorofcredit",
+    "published": "2026-12-29",
+    "added": "2026-12-30",
+    "expires": null,
+    "card_id": null,
+    "issuer": null
+  },
+  {
+    "id": "doc-2026-12-29-amex-offer-bbc",
+    "kind": "card_linked",
+    "title": "Amex Offers: spend $49.99 at BBC.com, get $49.99 back",
+    "url": "https://www.doctorofcredit.com/amex-offers-bbc-com-spend-49-99-get-49-99-back/",
+    "source": "doctorofcredit",
+    "published": "2026-12-29",
+    "added": "2026-12-30",
+    "expires": null,
+    "card_id": null,
+    "issuer": "amex"
+  },
+  {
+    "id": "doc-2026-12-29-amtrak-rail-pass-250",
+    "kind": "shopping",
+    "title": "Amtrak rail pass for $250, about $249 off",
+    "url": "https://www.doctorofcredit.com/amtrak-rail-pass-250-save-249-2/",
+    "source": "doctorofcredit",
+    "published": "2026-12-29",
+    "added": "2026-12-30",
+    "expires": null,
+    "card_id": null,
+    "issuer": null
+  },
+  {
+    "id": "doc-2026-12-29-capital-one-giftcards-com",
+    "kind": "card_linked",
+    "title": "Capital One Shopping/Offers: up to 10% back at Giftcards.com",
+    "url": "https://www.doctorofcredit.com/capital-one-shopping-3-10-back-on-giftcards-com/",
+    "source": "doctorofcredit",
+    "published": "2026-12-29",
+    "added": "2026-12-30",
+    "expires": null,
+    "card_id": null,
+    "issuer": "capital_one"
+  },
+  {
     "id": "doc-2026-12-27-office-depot-visa-gift-cards-15-off",
     "kind": "shopping",
     "title": "Office Depot/Max: $15 instant discount on $300 of Visa gift cards, 12/27-1/2",
@@ -907,30 +979,6 @@
     "source": "doctorofcredit",
     "published": "2026-12-02",
     "added": "2026-12-03",
-    "expires": null,
-    "card_id": null,
-    "issuer": null
-  },
-  {
-    "id": "doc-2026-11-28-amexgiftcard-no-fees",
-    "kind": "shopping",
-    "title": "AmExGiftCard.com: purchase fees waived on Vanilla eGift cards with a promo code",
-    "url": "https://www.doctorofcredit.com/amexgiftcard-com-100-off-purchase-shipping-fees-vanilla-egift-cards-with-promo-code-epic23/",
-    "source": "doctorofcredit",
-    "published": "2026-11-28",
-    "added": "2026-11-28",
-    "expires": null,
-    "card_id": null,
-    "issuer": null
-  },
-  {
-    "id": "doc-2026-11-28-samsung-wallet-installments",
-    "kind": "shopping",
-    "title": "Samsung Wallet: up to $150 back when paying by installments",
-    "url": "https://www.doctorofcredit.com/ymmv-samsung-wallet-get-up-to-300-back-when-you-use-installment-payments/",
-    "source": "doctorofcredit",
-    "published": "2026-11-28",
-    "added": "2026-11-29",
     "expires": null,
     "card_id": null,
     "issuer": null
