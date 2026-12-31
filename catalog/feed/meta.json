@@ -1,1 +1,1 @@
-{"ran_at": "2026-12-30T11:05:43Z", "items_seen": 15, "status": "failed", "reason": "issuer pages unreachable from this environment (bot wall, blocked hosts, page script not loaded)", "confirmations": {"attempted": 10, "failed": 10}}
+{ "ran_at": "2026-12-31T11:04:41Z", "items_seen": 9, "status": "failed", "reason": "issuer pages unreachable from this environment (bot wall, blocked hosts, page script not loaded)", "confirmations": { "attempted": 10, "failed": 10 } }
