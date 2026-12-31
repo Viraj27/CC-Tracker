@@ -1,5 +1,29 @@
 [
   {
+    "id": "doc-2026-12-30-amex-delta-offers-90k",
+    "kind": "card_offer",
+    "title": "Amex Delta cards: targeted offers up to 90,000 miles + $300 reported",
+    "url": "https://www.doctorofcredit.com/ymmv-american-express-delta-offers-up-to-75000-miles-200-statement-credit-no-lifetime-language/",
+    "source": "doctorofcredit",
+    "published": "2026-12-30",
+    "added": "2026-12-31",
+    "expires": null,
+    "card_id": null,
+    "issuer": "amex"
+  },
+  {
+    "id": "doc-2026-12-30-bestbuy-chipotle-giftcard",
+    "kind": "shopping",
+    "title": "Best Buy: $100 Chipotle e-gift card for $85",
+    "url": "https://www.doctorofcredit.com/bestbuy-com-100-chipotle-egiftcard-for-85/",
+    "source": "doctorofcredit",
+    "published": "2026-12-30",
+    "added": "2026-12-31",
+    "expires": null,
+    "card_id": null,
+    "issuer": null
+  },
+  {
     "id": "doc-2026-12-30-citi-strata-elite-75k",
     "kind": "card_offer",
     "title": "Citi Strata Elite: 75,000-point bonus plus Rakuten cashback reported",
@@ -10,6 +34,18 @@
     "expires": null,
     "card_id": "citi-strata-elite",
     "issuer": "citi"
+  },
+  {
+    "id": "doc-2026-12-30-kroger-4x-fuel-giftcards",
+    "kind": "shopping",
+    "title": "Kroger / Harris Teeter: 4x fuel points on third-party gift cards",
+    "url": "https://www.doctorofcredit.com/kroger-harris-teeter-stores-4x-fuel-points-on-select-gift-cards-includes-fixed-visa-mc-10-7-10-20/",
+    "source": "doctorofcredit",
+    "published": "2026-12-30",
+    "added": "2026-12-31",
+    "expires": null,
+    "card_id": null,
+    "issuer": null
   },
   {
     "id": "doc-2026-12-30-rakuten-more-citi-cards",
